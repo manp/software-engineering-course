@@ -14,3 +14,4 @@
 ## جلسات
 - [جلسه ۰ — مفاهیم پایه](sessions/0-intro/index.md)
 - [جلسه ۱ — تحلیل: اصول، مدل‌سازی و Use Case](sessions/1-analysis/index.md)
+- [جلسه ۲ — اسکرام: از تئوری تا اجرا](sessions/2-scrum/index.md)

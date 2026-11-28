@@ -38,3 +38,4 @@
 |---|---|---|
 | ۰ | مفاهیم پایه — بدهی فنی، SDLC، متدولوژی‌ها | [index](sessions/0-intro/index.md) |
 | ۱ | اصول اولیه، مدل‌سازی و نمودار Use Case | [مشاهده](sessions/1-analysis/01-principles-modeling-use-case.md) |
+| ۲ | **اسکرام** — نقش‌ها، رویدادها و اجرا در این ترم | [مشاهده](sessions/2-scrum/index.md) |
