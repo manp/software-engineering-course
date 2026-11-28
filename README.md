@@ -28,7 +28,8 @@
 
 - [راهنمای کامل پروژهٔ ترم](projects/README.md)
 - [فهرست موضوع‌های پیشنهادی (۴۰+ موضوع)](projects/topics.md)
-- [تمرین جاری — تکمیل اسناد فاز Planning](assignments/week3-planning-artifacts.md)
+- [تمرین جاری — نمودار Use Case به سبک اینستاگرام](assignments/week4-usecase-instagram.md)
+- [تمرین فعال — اسناد رسمی فاز Planning](assignments/week3-planning-artifacts.md)
 - [راهنمای کار با VS Code و Git](resources/vscode-git-guide.md) — برای دانشجویانی که لپ‌تاپ ندارند یا با گیت آشنا نیستند
 
 ## 📚 جلسات
