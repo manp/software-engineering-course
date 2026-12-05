@@ -17,11 +17,11 @@
 ```mermaid
 flowchart LR
     subgraph SDLC
-        A[برنامه‌ریزی<br/>Planning] --> B[تحلیل<br/>Analysis]
-        B --> C[طراحی<br/>Design]
-        C --> D[پیاده‌سازی<br/>Implementation]
-        D --> E[تست و استقرار<br/>Testing & Deployment]
-        E --> F[نگهداری<br/>Maintenance]
+        A["برنامه‌ریزی<br/>Planning"] --> B["تحلیل<br/>Analysis"]
+        B --> C["طراحی<br/>Design"]
+        C --> D["پیاده‌سازی<br/>Implementation"]
+        D --> E["تست و استقرار<br/>Testing & Deployment"]
+        E --> F["نگهداری<br/>Maintenance"]
         F -.-> A
     end
 ```
@@ -79,7 +79,7 @@ flowchart LR
 
 ```mermaid
 flowchart LR
-    A[هزینه اصلاح کم] --- B[نیازمندی‌ها]
+    A[هزینه اصلاح کم] --- B["نیازمندی‌ها"]
     B --> C[طراحی]
     C --> D[کدنویسی]
     D --> E[تست]
