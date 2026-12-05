@@ -39,3 +39,19 @@
 | ۰ | مفاهیم پایه — بدهی فنی، SDLC، متدولوژی‌ها | [index](sessions/0-intro/index.md) |
 | ۱ | اصول اولیه، مدل‌سازی و نمودار Use Case | [مشاهده](sessions/1-analysis/01-principles-modeling-use-case.md) |
 | ۲ | **اسکرام** — نقش‌ها، رویدادها و اجرا در این ترم | [مشاهده](sessions/2-scrum/index.md) |
+| ۳ | **نمودار Activity** — مدل‌سازی فرآیند | [مشاهده](sessions/3-activity/01-activity-diagram.md) |
+| ۴ | **نمودار Class** — مدل داده | [مشاهده](sessions/4-class/01-class-diagram.md) |
+| ۵ | **نمودار Sequence** — مدل‌سازی تعامل | [مشاهده](sessions/5-sequence/01-sequence-diagram.md) |
+
+## 📐 چهار نمودار UML فاز Analysis
+
+هر نمودار یک مطلب مرجع کامل دارد: جزئیات، مثال‌های واقعی، خطاهای رایج و نمونهٔ کد Mermaid.
+
+| نمودار | سؤال اصلی | مطلب مرجع |
+|---|---|---|
+| **Use Case** | چه کسی، چه کاری؟ | [مرجع کامل](sessions/1-analysis/02-use-case-diagram.md) |
+| **Activity** | جریان کار چطور پیش می‌رود؟ | [مرجع کامل](sessions/3-activity/01-activity-diagram.md) |
+| **Class** | چه داده‌ای نگه داشته می‌شود؟ | [مرجع کامل](sessions/4-class/01-class-diagram.md) |
+| **Sequence** | چه پیامی، به چه کسی، کِی؟ | [مرجع کامل](sessions/5-sequence/01-sequence-diagram.md) |
+
+> تمام نمودارها در این درس با **Mermaid** رسم می‌شوند تا در گیت بمانند و تغییراتشان قابل دیف باشد.
