@@ -1,0 +1,109 @@
+{
+  "startedAt": "2026-11-08T10:46:31.541Z",
+  "duration": 56.529,
+  "events": [
+    {
+      "t": 0.001,
+      "label": "wait 1s"
+    },
+    {
+      "t": 1.026,
+      "label": "caption: راه اول: از پالت فرمان، دستور Git: Clone را اجرا می‌کنیم."
+    },
+    {
+      "t": 2.244,
+      "label": "caption: از پالت فرمان، Git: Clone را اجرا می‌کنیم."
+    },
+    {
+      "t": 2.634,
+      "label": "key ctrl+shift+p"
+    },
+    {
+      "t": 8.066,
+      "label": "type \"git clone\""
+    },
+    {
+      "t": 10.079,
+      "label": "caption: دستور Git: Clone را انتخاب می‌کنیم."
+    },
+    {
+      "t": 11.823,
+      "label": "key enter"
+    },
+    {
+      "t": 15.442,
+      "label": "caption: آدرس مخزن را در کادر وارد می‌کنیم."
+    },
+    {
+      "t": 16.98,
+      "label": "caption: آدرس مخزن را در کادر می‌نویسیم."
+    },
+    {
+      "t": 20.878,
+      "label": "type \"https://github.com/manp/vscode-git-demo.\""
+    },
+    {
+      "t": 23.078,
+      "label": "key enter"
+    },
+    {
+      "t": 27.587,
+      "label": "caption: پوشهٔ مقصد را تأیید می‌کنیم."
+    },
+    {
+      "t": 28.887,
+      "label": "key enter"
+    },
+    {
+      "t": 32.917,
+      "label": "no open-dialog; continuing"
+    },
+    {
+      "t": 32.928,
+      "label": "caption: راه دوم: همان کار با دستور git در ترمینال."
+    },
+    {
+      "t": 34.141,
+      "label": "caption: همان کار از ترمینال: دستور git clone."
+    },
+    {
+      "t": 34.2,
+      "label": "key ctrl+`"
+    },
+    {
+      "t": 37.003,
+      "label": "focus terminal",
+      "x": 0,
+      "y": 0
+    },
+    {
+      "t": 38.12,
+      "label": "caption: دستور clone را در ترمینال می‌نویسیم."
+    },
+    {
+      "t": 38.923,
+      "label": "typeKeys \"cd ~ && ls\""
+    },
+    {
+      "t": 39.249,
+      "label": "key enter"
+    },
+    {
+      "t": 45.869,
+      "label": "typeKeys \"git clone https://github.com/manp/vscode\""
+    },
+    {
+      "t": 46.185,
+      "label": "key enter"
+    },
+    {
+      "t": 53.012,
+      "label": "typeKeys \"cd demo-terminal && git log --oneline\""
+    },
+    {
+      "t": 53.324,
+      "label": "key enter"
+    }
+  ],
+  "videoDuration": 63.034
+}

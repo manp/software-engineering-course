@@ -1,0 +1,85 @@
+{
+  "startedAt": "2026-11-08T10:58:56.333Z",
+  "duration": 24.795,
+  "events": [
+    {
+      "t": 0.056,
+      "label": "wait 1s"
+    },
+    {
+      "t": 1.084,
+      "label": "caption: همان کارها روی گوشی: رابط فشرده می‌شود."
+    },
+    {
+      "t": 2.41,
+      "label": "caption: نوار کنار برای دسترسی به فایل‌ها."
+    },
+    {
+      "t": 3.531,
+      "label": "tap explorer",
+      "x": 0,
+      "y": 60
+    },
+    {
+      "t": 4.749,
+      "label": "tab open at start: notes.md"
+    },
+    {
+      "t": 4.766,
+      "label": "caption: در ادیتور یک خط اضافه می‌کنیم."
+    },
+    {
+      "t": 7.059,
+      "label": "tap editor",
+      "x": 1134,
+      "y": 347
+    },
+    {
+      "t": 7.788,
+      "label": "caption: به انتهای فایل می‌رویم و خط تازه می‌زنیم."
+    },
+    {
+      "t": 7.887,
+      "label": "key ctrl+end"
+    },
+    {
+      "t": 8.782,
+      "label": "key enter"
+    },
+    {
+      "t": 11.483,
+      "label": "type \"- موبایل: ویرایش سریع\""
+    },
+    {
+      "t": 11.988,
+      "label": "key ctrl+s"
+    },
+    {
+      "t": 13.347,
+      "label": "caption: و کامیت از تب Source Control."
+    },
+    {
+      "t": 13.364,
+      "label": "caption: تب Source Control روی گوشی."
+    },
+    {
+      "t": 13.858,
+      "label": "key ctrl+shift+g"
+    },
+    {
+      "t": 18.59,
+      "label": "tap commit message",
+      "x": 0,
+      "y": 0
+    },
+    {
+      "t": 21.687,
+      "label": "type \"docs: mobile quick edit\""
+    },
+    {
+      "t": 22.985,
+      "label": "caption: تمام شد — همان چرخه، روی گوشی."
+    }
+  ],
+  "videoDuration": 30.867
+}

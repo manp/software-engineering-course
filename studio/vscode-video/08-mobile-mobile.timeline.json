@@ -1,0 +1,66 @@
+{
+  "startedAt": "2026-11-08T03:34:51.719Z",
+  "duration": 18.007,
+  "events": [
+    {
+      "t": 0.035,
+      "label": "wait 1s"
+    },
+    {
+      "t": 1.037,
+      "label": "caption: همان کارها روی گوشی: رابط فشرده می‌شود."
+    },
+    {
+      "t": 2.395,
+      "label": "caption: نوار کنار برای دسترسی به فایل‌ها."
+    },
+    {
+      "t": 3.427,
+      "label": "tap explorer",
+      "x": 26,
+      "y": 95
+    },
+    {
+      "t": 4.666,
+      "label": "tab open at start: README.md"
+    },
+    {
+      "t": 4.666,
+      "label": "caption: در ادیتور یک خط اضافه می‌کنیم."
+    },
+    {
+      "t": 6.514,
+      "label": "tap editor",
+      "x": 368,
+      "y": 361
+    },
+    {
+      "t": 7.279,
+      "label": "key ctrl+end"
+    },
+    {
+      "t": 8.147,
+      "label": "key enter"
+    },
+    {
+      "t": 9.764,
+      "label": "type \"- موبایل: ویرایش سریع\""
+    },
+    {
+      "t": 10.339,
+      "label": "key ctrl+s"
+    },
+    {
+      "t": 11.659,
+      "label": "caption: و کامیت از تب Source Control."
+    },
+    {
+      "t": 11.757,
+      "label": "key ctrl+shift+g"
+    },
+    {
+      "t": 16.201,
+      "label": "caption: تمام شد — همان چرخه، روی گوشی."
+    }
+  ]
+}

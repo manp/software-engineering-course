@@ -1,0 +1,143 @@
+{
+  "startedAt": "2026-11-08T10:42:08.123Z",
+  "duration": 30.005,
+  "events": [
+    {
+      "t": 0.003,
+      "label": "wait 1.2s"
+    },
+    {
+      "t": 1.23,
+      "label": "caption: این محیط VS Code است؛ پنج بخش اصلی دارد."
+    },
+    {
+      "t": 1.232,
+      "label": "wait 1s"
+    },
+    {
+      "t": 3.194,
+      "label": "sidebar: explorer icon",
+      "x": 0,
+      "y": -60
+    },
+    {
+      "t": 4.513,
+      "label": "zoom 1.45x @120,120"
+    },
+    {
+      "t": 4.946,
+      "label": "caption: اکسپلورر: ساختار پوشه‌های پروژه"
+    },
+    {
+      "t": 5.704,
+      "label": "hover explorer root"
+    },
+    {
+      "t": 6.623,
+      "label": "zoom reset"
+    },
+    {
+      "t": 6.755,
+      "label": "caption: ادیتور: جایی که فایل را می‌خوانیم و ویرایش می‌کنیم."
+    },
+    {
+      "t": 6.77,
+      "label": "caption: فایل README را با Ctrl+P باز می‌کنیم."
+    },
+    {
+      "t": 7,
+      "label": "key ctrl+p"
+    },
+    {
+      "t": 8.342,
+      "label": "type \"README\""
+    },
+    {
+      "t": 9.013,
+      "label": "key enter"
+    },
+    {
+      "t": 11.924,
+      "label": "zoom 1.3x @1211,296"
+    },
+    {
+      "t": 12.483,
+      "label": "zoom reset"
+    },
+    {
+      "t": 12.609,
+      "label": "caption: پنل ترمینال: دستورهای گیت و پروژه اینجا اجرا می‌شوند."
+    },
+    {
+      "t": 12.621,
+      "label": "caption: ترمینال یکپارچه را باز می‌کنیم."
+    },
+    {
+      "t": 12.689,
+      "label": "key ctrl+`"
+    },
+    {
+      "t": 16.155,
+      "label": "terminal panel",
+      "x": 0,
+      "y": 0
+    },
+    {
+      "t": 17.079,
+      "label": "caption: نوار وضعیت: شاخهٔ گیت، خطاها و هشدارها."
+    },
+    {
+      "t": 17.169,
+      "label": "key ctrl+`"
+    },
+    {
+      "t": 19.273,
+      "label": "zoom 1.7x @0,0"
+    },
+    {
+      "t": 20.735,
+      "label": "hover status bar"
+    },
+    {
+      "t": 21.641,
+      "label": "zoom reset"
+    },
+    {
+      "t": 21.768,
+      "label": "caption: پالت فرمان: همهٔ دستورها با Ctrl+Shift+P."
+    },
+    {
+      "t": 21.779,
+      "label": "caption: و پالت فرمان با Ctrl+Shift+P."
+    },
+    {
+      "t": 22.164,
+      "label": "key ctrl+shift+p"
+    },
+    {
+      "t": 24.633,
+      "label": "zoom 1.35x @961,35"
+    },
+    {
+      "t": 25.511,
+      "label": "type \">\""
+    },
+    {
+      "t": 27.393,
+      "label": "type \"theme\""
+    },
+    {
+      "t": 28.303,
+      "label": "zoom reset"
+    },
+    {
+      "t": 28.559,
+      "label": "key escape"
+    },
+    {
+      "t": 29.402,
+      "label": "wait 0.6s"
+    }
+  ],
+  "videoDuration": 35.067
+}

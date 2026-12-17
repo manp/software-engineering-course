@@ -1,0 +1,950 @@
+{
+  "project": "درس کار تیمی با گیت در VS Code — ضبط خام",
+  "generated": "2026-11-08T03:40:00Z",
+  "harness": "/workspace/tools/vscoderec",
+  "demo_repo": "https://github.com/manp/vscode-git-demo",
+  "notes": [
+    "همهٔ کلیپ‌ها بی‌صدا هستند؛ استودیو صدا اضافه می‌کند.",
+    "کپشن‌ها در تصویر سوخته‌اند و با نریشن هم‌متن‌اند — زیرنویس نسوزانید.",
+    "در کلیپ‌های موبایل کپشن در نوار زیر قاب گوشی است، نه روی رابط.",
+    "ادیتور با فونت Vazirmatn کانفیگ شده تا فارسی درست شکل بگیرد.",
+    "کلیپ ۰۹ به‌جای ترمینال زنده، همان دستورها را در فایل نشان می‌دهد (محدودیت مستندشده).",
+    "spec.steps زمان هر اقدام را برای هم‌گام‌سازی می‌دهد."
+  ],
+  "clips": [
+    {
+      "id": "01-interface-desktop",
+      "title": "آشنایی با رابط VS Code",
+      "device": "desktop",
+      "video": "01-interface-desktop.mp4",
+      "timeline": "01-interface-desktop.timeline.json",
+      "audio": null,
+      "spec": {
+        "width": 1920,
+        "height": 1080,
+        "fps": "30/1",
+        "frames": 1009,
+        "duration": 33.63,
+        "bytes": 962959
+      },
+      "steps": [
+        {
+          "t": 0.001,
+          "action": "wait 1.2s"
+        },
+        {
+          "t": 1.209,
+          "action": "caption: این محیط VS Code است؛ پنج بخش اصلی دارد."
+        },
+        {
+          "t": 1.21,
+          "action": "wait 1s"
+        },
+        {
+          "t": 3.404,
+          "action": "sidebar: explorer icon"
+        },
+        {
+          "t": 4.695,
+          "action": "zoom 1.45x @169,216"
+        },
+        {
+          "t": 5.123,
+          "action": "caption: اکسپلورر: ساختار پوشه‌های پروژه"
+        },
+        {
+          "t": 6.07,
+          "action": "hover explorer root"
+        },
+        {
+          "t": 7.028,
+          "action": "zoom reset"
+        },
+        {
+          "t": 7.178,
+          "action": "caption: ادیتور: جایی که فایل را می‌خوانیم و ویرایش می‌کنیم."
+        },
+        {
+          "t": 7.324,
+          "action": "key ctrl+p"
+        },
+        {
+          "t": 8.814,
+          "action": "type \"README\""
+        },
+        {
+          "t": 9.435,
+          "action": "key enter"
+        },
+        {
+          "t": 12.368,
+          "action": "zoom 1.3x @688,296"
+        },
+        {
+          "t": 12.91,
+          "action": "zoom reset"
+        },
+        {
+          "t": 13.048,
+          "action": "caption: پنل ترمینال: دستورهای گیت و پروژه اینجا اجرا می‌شوند."
+        },
+        {
+          "t": 13.192,
+          "action": "key ctrl+`"
+        },
+        {
+          "t": 16.9,
+          "action": "terminal panel"
+        },
+        {
+          "t": 17.826,
+          "action": "caption: نوار وضعیت: شاخهٔ گیت، خطاها و هشدارها."
+        },
+        {
+          "t": 17.888,
+          "action": "key ctrl+`"
+        },
+        {
+          "t": 19.982,
+          "action": "zoom 1.7x @960,1066"
+        },
+        {
+          "t": 21.46,
+          "action": "hover status bar"
+        },
+        {
+          "t": 22.387,
+          "action": "zoom reset"
+        },
+        {
+          "t": 22.52,
+          "action": "caption: پالت فرمان: همهٔ دستورها با Ctrl+Shift+P."
+        },
+        {
+          "t": 22.913,
+          "action": "key ctrl+shift+p"
+        },
+        {
+          "t": 25.432,
+          "action": "zoom 1.35x @961,36"
+        },
+        {
+          "t": 26.258,
+          "action": "type \">\""
+        },
+        {
+          "t": 27.796,
+          "action": "type \"theme\""
+        },
+        {
+          "t": 28.738,
+          "action": "zoom reset"
+        },
+        {
+          "t": 29.145,
+          "action": "key escape"
+        },
+        {
+          "t": 29.967,
+          "action": "wait 0.6s"
+        }
+      ]
+    },
+    {
+      "id": "02-extensions-desktop",
+      "title": "افزونه‌ها",
+      "device": "desktop",
+      "video": "02-extensions-desktop.mp4",
+      "timeline": "02-extensions-desktop.timeline.json",
+      "audio": null,
+      "spec": {
+        "width": 1920,
+        "height": 1080,
+        "fps": "30/1",
+        "frames": 1130,
+        "duration": 37.67,
+        "bytes": 1436573
+      },
+      "steps": [
+        {
+          "t": 0,
+          "action": "wait 1s"
+        },
+        {
+          "t": 1.029,
+          "action": "caption: نمای Extensions: افزونه‌های نصب‌شده اینجا هستند."
+        },
+        {
+          "t": 1.454,
+          "action": "key ctrl+shift+x"
+        },
+        {
+          "t": 5.464,
+          "action": "zoom 1.4x @198,238"
+        },
+        {
+          "t": 7.099,
+          "action": "installed list has markdown+gitlens: true"
+        },
+        {
+          "t": 7.956,
+          "action": "hover installed extension"
+        },
+        {
+          "t": 8.866,
+          "action": "zoom reset"
+        },
+        {
+          "t": 9.646,
+          "action": "caption: در جست‌وجو، یک افزونهٔ دیگر را پیدا می‌کنیم."
+        },
+        {
+          "t": 11.771,
+          "action": "focus extension search"
+        },
+        {
+          "t": 12.367,
+          "action": "key ctrl+a"
+        },
+        {
+          "t": 13.383,
+          "action": "type \"python\""
+        },
+        {
+          "t": 17.345,
+          "action": "caption: نتایج جست‌وجو با نام ناشر و تعداد نصب."
+        },
+        {
+          "t": 17.924,
+          "action": "zoom 1.45x @196,168"
+        },
+        {
+          "t": 19.256,
+          "action": "zoom reset"
+        },
+        {
+          "t": 19.794,
+          "action": "caption: روی نتیجه کلیک می‌کنیم تا صفحهٔ جزئیات باز شود."
+        },
+        {
+          "t": 21.432,
+          "action": "open extension details"
+        },
+        {
+          "t": 25.009,
+          "action": "caption: دکمهٔ Install نصب را شروع می‌کند."
+        },
+        {
+          "t": 26.536,
+          "action": "click install"
+        },
+        {
+          "t": 32.071,
+          "action": "install button state: [\"migrate\",\"update\",\"install\",\"installing\",\"set display language\",\"clear display language\",\"install\",\"install\"]"
+        },
+        {
+          "t": 32.093,
+          "action": "caption: برمی‌گردیم به فهرست افزونه‌های نصب‌شده."
+        },
+        {
+          "t": 34.393,
+          "action": "back to installed"
+        }
+      ]
+    },
+    {
+      "id": "03-clone-desktop",
+      "title": "کلون کردن مخزن",
+      "device": "desktop",
+      "video": "03-clone-desktop.mp4",
+      "timeline": "03-clone-desktop.timeline.json",
+      "audio": null,
+      "spec": {
+        "width": 1920,
+        "height": 1080,
+        "fps": "30/1",
+        "frames": 1864,
+        "duration": 62.13,
+        "bytes": 1157532
+      },
+      "steps": [
+        {
+          "t": 0.001,
+          "action": "wait 1s"
+        },
+        {
+          "t": 1.024,
+          "action": "caption: راه اول: از پالت فرمان، دستور Git: Clone را اجرا می‌کنیم."
+        },
+        {
+          "t": 2.542,
+          "action": "key ctrl+shift+p"
+        },
+        {
+          "t": 7.885,
+          "action": "type \"git clone\""
+        },
+        {
+          "t": 9.945,
+          "action": "caption: دستور Git: Clone را انتخاب می‌کنیم."
+        },
+        {
+          "t": 11.713,
+          "action": "key enter"
+        },
+        {
+          "t": 15.339,
+          "action": "caption: آدرس مخزن را در کادر وارد می‌کنیم."
+        },
+        {
+          "t": 20.378,
+          "action": "type \"https://github.com/manp/vscode-git-demo.\""
+        },
+        {
+          "t": 22.609,
+          "action": "key enter"
+        },
+        {
+          "t": 27.119,
+          "action": "caption: پوشهٔ مقصد را تأیید می‌کنیم."
+        },
+        {
+          "t": 28.423,
+          "action": "key enter"
+        },
+        {
+          "t": 32.466,
+          "action": "no open-dialog; continuing"
+        },
+        {
+          "t": 32.484,
+          "action": "caption: راه دوم: همان کار با دستور git در ترمینال."
+        },
+        {
+          "t": 33.839,
+          "action": "key ctrl+`"
+        },
+        {
+          "t": 36.347,
+          "action": "caption: دستور clone را در ترمینال می‌نویسیم."
+        },
+        {
+          "t": 37.412,
+          "action": "type \"cd ~ && ls\""
+        },
+        {
+          "t": 37.768,
+          "action": "key enter"
+        },
+        {
+          "t": 45.423,
+          "action": "type \"git clone https://github.com/manp/vscode\""
+        },
+        {
+          "t": 45.742,
+          "action": "key enter"
+        },
+        {
+          "t": 53.092,
+          "action": "type \"cd demo-terminal && git log --oneline\""
+        },
+        {
+          "t": 53.413,
+          "action": "key enter"
+        }
+      ]
+    },
+    {
+      "id": "04-markdown-desktop",
+      "title": "Markdown و پیش‌نمایش",
+      "device": "desktop",
+      "video": "04-markdown-desktop.mp4",
+      "timeline": "04-markdown-desktop.timeline.json",
+      "audio": null,
+      "spec": {
+        "width": 1920,
+        "height": 1080,
+        "fps": "30/1",
+        "frames": 766,
+        "duration": 25.53,
+        "bytes": 478499
+      },
+      "steps": [
+        {
+          "t": 0.005,
+          "action": "wait 1s"
+        },
+        {
+          "t": 1.018,
+          "action": "caption: فایل README را با Ctrl+P باز می‌کنیم."
+        },
+        {
+          "t": 2.386,
+          "action": "key ctrl+p"
+        },
+        {
+          "t": 4.704,
+          "action": "type \"README.md\""
+        },
+        {
+          "t": 6.036,
+          "action": "key enter"
+        },
+        {
+          "t": 8.762,
+          "action": "caption: این متن Markdown خام است."
+        },
+        {
+          "t": 8.789,
+          "action": "caption: با Ctrl+Shift+V پیش‌نمایش را باز می‌کنیم."
+        },
+        {
+          "t": 9.986,
+          "action": "key ctrl+shift+v"
+        },
+        {
+          "t": 14.947,
+          "action": "caption: این نسخهٔ رندرشده است: عنوان، فهرست و بلوک کد."
+        },
+        {
+          "t": 16.932,
+          "action": "zoom 1.4x @1492,327"
+        },
+        {
+          "t": 19.238,
+          "action": "zoom reset"
+        },
+        {
+          "t": 19.401,
+          "action": "wait 0.8s"
+        }
+      ]
+    },
+    {
+      "id": "05-edit-desktop",
+      "title": "ویرایش فایل، ذخیره و diff",
+      "device": "desktop",
+      "video": "05-edit-desktop.mp4",
+      "timeline": "05-edit-desktop.timeline.json",
+      "audio": null,
+      "spec": {
+        "width": 1920,
+        "height": 1080,
+        "fps": "30/1",
+        "frames": 956,
+        "duration": 31.87,
+        "bytes": 550998
+      },
+      "steps": [
+        {
+          "t": 0.002,
+          "action": "wait 1s"
+        },
+        {
+          "t": 1.04,
+          "action": "caption: سند نیازمندی‌ها را باز می‌کنیم."
+        },
+        {
+          "t": 1.298,
+          "action": "key ctrl+p"
+        },
+        {
+          "t": 3.63,
+          "action": "type \"00-overview.md\""
+        },
+        {
+          "t": 5.089,
+          "action": "key enter"
+        },
+        {
+          "t": 8.018,
+          "action": "caption: با نوع‌کردن، یک بخش تازه به سند اضافه می‌کنیم."
+        },
+        {
+          "t": 10.283,
+          "action": "focus editor"
+        },
+        {
+          "t": 10.902,
+          "action": "key ctrl+end"
+        },
+        {
+          "t": 11.723,
+          "action": "key enter"
+        },
+        {
+          "t": 12.298,
+          "action": "key enter"
+        },
+        {
+          "t": 13.404,
+          "action": "type \"## نقش‌ها\""
+        },
+        {
+          "t": 13.595,
+          "action": "key enter"
+        },
+        {
+          "t": 13.837,
+          "action": "key enter"
+        },
+        {
+          "t": 16.206,
+          "action": "type \"- دانشجو: ثبت درخواست\""
+        },
+        {
+          "t": 16.442,
+          "action": "key enter"
+        },
+        {
+          "t": 18.911,
+          "action": "type \"- استاد: بررسی و تأیید\""
+        },
+        {
+          "t": 19.654,
+          "action": "caption: با Ctrl+S ذخیره می‌کنیم. خطوط تازه با رنگ مشخص می‌شوند."
+        },
+        {
+          "t": 19.785,
+          "action": "key ctrl+s"
+        },
+        {
+          "t": 22.13,
+          "action": "key ctrl+shift+g"
+        },
+        {
+          "t": 24.773,
+          "action": "caption: تب Source Control تغییر یافته‌ها را نشان می‌دهد."
+        },
+        {
+          "t": 26.2,
+          "action": "changed file row not found"
+        },
+        {
+          "t": 26.201,
+          "action": "wait 1.2s"
+        }
+      ]
+    },
+    {
+      "id": "06-newfile-desktop",
+      "title": "فایل جدید",
+      "device": "desktop",
+      "video": "06-newfile-desktop.mp4",
+      "timeline": "06-newfile-desktop.timeline.json",
+      "audio": null,
+      "spec": {
+        "width": 1920,
+        "height": 1080,
+        "fps": "30/1",
+        "frames": 1355,
+        "duration": 45.17,
+        "bytes": 983091
+      },
+      "steps": [
+        {
+          "t": 0.001,
+          "action": "wait 1s"
+        },
+        {
+          "t": 1.009,
+          "action": "caption: در اکسپلورر، پوشهٔ specification را باز می‌کنیم."
+        },
+        {
+          "t": 3.392,
+          "action": "select specification folder"
+        },
+        {
+          "t": 4.617,
+          "action": "caption: با پالت فرمان یک فایل تازه می‌سازیم."
+        },
+        {
+          "t": 6.043,
+          "action": "key ctrl+shift+p"
+        },
+        {
+          "t": 10.062,
+          "action": "type \"new file\""
+        },
+        {
+          "t": 11.686,
+          "action": "key enter"
+        },
+        {
+          "t": 14.405,
+          "action": "caption: نام کامل با مسیر را وارد می‌کنیم."
+        },
+        {
+          "t": 17.508,
+          "action": "type \"specification/01-client-request.md\""
+        },
+        {
+          "t": 19.061,
+          "action": "key enter"
+        },
+        {
+          "t": 22.488,
+          "action": "caption: محتوای سند درخواست مشتری را می‌نویسیم."
+        },
+        {
+          "t": 24.657,
+          "action": "type \"# درخواست مشتری\""
+        },
+        {
+          "t": 24.854,
+          "action": "key enter"
+        },
+        {
+          "t": 25.03,
+          "action": "key enter"
+        },
+        {
+          "t": 25.499,
+          "action": "type \"## شرح\""
+        },
+        {
+          "t": 25.716,
+          "action": "key enter"
+        },
+        {
+          "t": 28.959,
+          "action": "type \"مشتری می‌خواهد وضعیت درخواستش را پیگیری \""
+        },
+        {
+          "t": 29.169,
+          "action": "key enter"
+        },
+        {
+          "t": 29.384,
+          "action": "key enter"
+        },
+        {
+          "t": 30.596,
+          "action": "type \"## معیار پذیرش\""
+        },
+        {
+          "t": 30.832,
+          "action": "key enter"
+        },
+        {
+          "t": 32.669,
+          "action": "type \"- شمارهٔ پیگیری یکتا باشد\""
+        },
+        {
+          "t": 32.886,
+          "action": "key enter"
+        },
+        {
+          "t": 35.512,
+          "action": "type \"- وضعیت در چهار مرحله نمایش داده شود\""
+        },
+        {
+          "t": 36.165,
+          "action": "caption: با Ctrl+S ذخیره می‌کنیم."
+        },
+        {
+          "t": 36.278,
+          "action": "key ctrl+s"
+        },
+        {
+          "t": 38.894,
+          "action": "file visible in tree: false"
+        },
+        {
+          "t": 38.914,
+          "action": "caption: فایل تازه در پوشهٔ specification دیده می‌شود."
+        }
+      ]
+    },
+    {
+      "id": "07-commit-desktop",
+      "title": "کامیت و push",
+      "device": "desktop",
+      "video": "07-commit-desktop.mp4",
+      "timeline": "07-commit-desktop.timeline.json",
+      "audio": null,
+      "spec": {
+        "width": 1920,
+        "height": 1080,
+        "fps": "30/1",
+        "frames": 2478,
+        "duration": 82.6,
+        "bytes": 9146179
+      },
+      "steps": [
+        {
+          "t": 0.001,
+          "action": "wait 1s"
+        },
+        {
+          "t": 1.021,
+          "action": "caption: یک تغییر کوچک در فایل یادداشت‌ها می‌دهیم."
+        },
+        {
+          "t": 1.307,
+          "action": "key ctrl+p"
+        },
+        {
+          "t": 3.215,
+          "action": "type \"notes.md\""
+        },
+        {
+          "t": 4.624,
+          "action": "key enter"
+        },
+        {
+          "t": 7.415,
+          "action": "key ctrl+end"
+        },
+        {
+          "t": 8.409,
+          "action": "key enter"
+        },
+        {
+          "t": 11.454,
+          "action": "type \"- جلسه ۳: کامیت و پوش\""
+        },
+        {
+          "t": 11.658,
+          "action": "key ctrl+s"
+        },
+        {
+          "t": 13.787,
+          "action": "caption: تب Source Control را باز می‌کنیم."
+        },
+        {
+          "t": 14.312,
+          "action": "key ctrl+shift+p"
+        },
+        {
+          "t": 20.638,
+          "action": "typeKeys \"source control\""
+        },
+        {
+          "t": 23.313,
+          "action": "key enter"
+        },
+        {
+          "t": 28.726,
+          "action": "caption: فایل تغییر‌یافته را stage می‌کنیم."
+        },
+        {
+          "t": 31.373,
+          "action": "stage change"
+        },
+        {
+          "t": 33.637,
+          "action": "caption: پیام کامیت را می‌نویسیم."
+        },
+        {
+          "t": 34.846,
+          "action": "focus commit message"
+        },
+        {
+          "t": 35.635,
+          "action": "key ctrl+a"
+        },
+        {
+          "t": 35.997,
+          "action": "key delete"
+        },
+        {
+          "t": 36.319,
+          "action": "commit input after clear: len=40"
+        },
+        {
+          "t": 39.202,
+          "action": "type \"docs: add session 3 note\""
+        },
+        {
+          "t": 41.026,
+          "action": "caption: و دکمهٔ Commit را می‌زنیم."
+        },
+        {
+          "t": 42.088,
+          "action": "commit"
+        },
+        {
+          "t": 45.725,
+          "action": "caption: تغییرات کامیت شد؛ فهرست تغییرات خالی می‌شود."
+        },
+        {
+          "t": 47.558,
+          "action": "caption: همین چرخه با دستورهای گیت در ترمینال."
+        },
+        {
+          "t": 48.813,
+          "action": "key ctrl+`"
+        },
+        {
+          "t": 51.769,
+          "action": "focus terminal"
+        },
+        {
+          "t": 55.374,
+          "action": "typeKeys \"git status --short\""
+        },
+        {
+          "t": 55.761,
+          "action": "key enter"
+        },
+        {
+          "t": 66.737,
+          "action": "typeKeys \"echo \\\"- جلسه ۴: پوش\\\" >> docs/notes.md &&\""
+        },
+        {
+          "t": 67.042,
+          "action": "key enter"
+        },
+        {
+          "t": 70.648,
+          "action": "caption: و در پایان push می‌کنیم."
+        },
+        {
+          "t": 72.624,
+          "action": "typeKeys \"git push origin main\""
+        },
+        {
+          "t": 72.979,
+          "action": "key enter"
+        },
+        {
+          "t": 79.187,
+          "action": "typeKeys \"git log --oneline -3\""
+        },
+        {
+          "t": 79.57,
+          "action": "key enter"
+        }
+      ]
+    },
+    {
+      "id": "08-mobile-mobile",
+      "title": "چرخهٔ فشرده روی موبایل",
+      "device": "mobile",
+      "video": "08-mobile-mobile.mp4",
+      "timeline": "08-mobile-mobile.timeline.json",
+      "audio": null,
+      "spec": {
+        "width": 1920,
+        "height": 1080,
+        "fps": "30/1",
+        "frames": 738,
+        "duration": 24.6,
+        "bytes": 232808
+      },
+      "steps": [
+        {
+          "t": 0.035,
+          "action": "wait 1s"
+        },
+        {
+          "t": 1.037,
+          "action": "caption: همان کارها روی گوشی: رابط فشرده می‌شود."
+        },
+        {
+          "t": 2.395,
+          "action": "caption: نوار کنار برای دسترسی به فایل‌ها."
+        },
+        {
+          "t": 3.427,
+          "action": "tap explorer"
+        },
+        {
+          "t": 4.666,
+          "action": "tab open at start: README.md"
+        },
+        {
+          "t": 4.666,
+          "action": "caption: در ادیتور یک خط اضافه می‌کنیم."
+        },
+        {
+          "t": 6.514,
+          "action": "tap editor"
+        },
+        {
+          "t": 7.279,
+          "action": "key ctrl+end"
+        },
+        {
+          "t": 8.147,
+          "action": "key enter"
+        },
+        {
+          "t": 9.764,
+          "action": "type \"- موبایل: ویرایش سریع\""
+        },
+        {
+          "t": 10.339,
+          "action": "key ctrl+s"
+        },
+        {
+          "t": 11.659,
+          "action": "caption: و کامیت از تب Source Control."
+        },
+        {
+          "t": 11.757,
+          "action": "key ctrl+shift+g"
+        },
+        {
+          "t": 16.201,
+          "action": "caption: تمام شد — همان چرخه، روی گوشی."
+        }
+      ]
+    },
+    {
+      "id": "09-mobile-terminal-mobile",
+      "title": "گیت روی گوشی (دستورها)",
+      "device": "mobile",
+      "video": "09-mobile-terminal-mobile.mp4",
+      "timeline": "09-mobile-terminal-mobile.timeline.json",
+      "audio": null,
+      "spec": {
+        "width": 1920,
+        "height": 1080,
+        "fps": "30/1",
+        "frames": 826,
+        "duration": 27.53,
+        "bytes": 374687
+      },
+      "steps": [
+        {
+          "t": 0.001,
+          "action": "wait 1s"
+        },
+        {
+          "t": 1.002,
+          "action": "caption: روی موبایل، همین دستورهای گیت را در ترمینال مرورگر می‌زنیم."
+        },
+        {
+          "t": 4.469,
+          "action": "open mobile-git.md from Explorer"
+        },
+        {
+          "t": 9.139,
+          "action": "zoom 1.25x @368,249"
+        },
+        {
+          "t": 10.861,
+          "action": "caption: هر دستور، کاری که روی لپ‌تاپ انجام می‌دادیم را روی گوشی انجام می‌دهد."
+        },
+        {
+          "t": 13.48,
+          "action": "zoom reset"
+        },
+        {
+          "t": 13.606,
+          "action": "caption: و نتیجه‌اش همان است: فایل در مخزن ثبت و کامیت می‌شود."
+        },
+        {
+          "t": 15.769,
+          "action": "key ctrl+shift+v"
+        },
+        {
+          "t": 20.184,
+          "action": "wait 0.8s"
+        }
+      ]
+    }
+  ]
+}

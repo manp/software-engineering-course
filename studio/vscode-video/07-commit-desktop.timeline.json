@@ -1,0 +1,158 @@
+{
+  "startedAt": "2026-11-08T02:56:09.762Z",
+  "duration": 82.773,
+  "events": [
+    {
+      "t": 0.001,
+      "label": "wait 1s"
+    },
+    {
+      "t": 1.021,
+      "label": "caption: یک تغییر کوچک در فایل یادداشت‌ها می‌دهیم."
+    },
+    {
+      "t": 1.307,
+      "label": "key ctrl+p"
+    },
+    {
+      "t": 3.215,
+      "label": "type \"notes.md\""
+    },
+    {
+      "t": 4.624,
+      "label": "key enter"
+    },
+    {
+      "t": 7.415,
+      "label": "key ctrl+end"
+    },
+    {
+      "t": 8.409,
+      "label": "key enter"
+    },
+    {
+      "t": 11.454,
+      "label": "type \"- جلسه ۳: کامیت و پوش\""
+    },
+    {
+      "t": 11.658,
+      "label": "key ctrl+s"
+    },
+    {
+      "t": 13.787,
+      "label": "caption: تب Source Control را باز می‌کنیم."
+    },
+    {
+      "t": 14.312,
+      "label": "key ctrl+shift+p"
+    },
+    {
+      "t": 20.638,
+      "label": "typeKeys \"source control\""
+    },
+    {
+      "t": 23.313,
+      "label": "key enter"
+    },
+    {
+      "t": 28.726,
+      "label": "caption: فایل تغییر‌یافته را stage می‌کنیم."
+    },
+    {
+      "t": 31.373,
+      "label": "stage change",
+      "x": 304,
+      "y": 200
+    },
+    {
+      "t": 33.637,
+      "label": "caption: پیام کامیت را می‌نویسیم."
+    },
+    {
+      "t": 34.846,
+      "label": "focus commit message",
+      "x": 201,
+      "y": 113
+    },
+    {
+      "t": 35.635,
+      "label": "key ctrl+a"
+    },
+    {
+      "t": 35.997,
+      "label": "key delete"
+    },
+    {
+      "t": 36.319,
+      "label": "commit input after clear: len=40"
+    },
+    {
+      "t": 39.202,
+      "label": "type \"docs: add session 3 note\""
+    },
+    {
+      "t": 41.026,
+      "label": "caption: و دکمهٔ Commit را می‌زنیم."
+    },
+    {
+      "t": 42.088,
+      "label": "commit",
+      "x": 255,
+      "y": 81
+    },
+    {
+      "t": 45.725,
+      "label": "caption: تغییرات کامیت شد؛ فهرست تغییرات خالی می‌شود."
+    },
+    {
+      "t": 47.558,
+      "label": "caption: همین چرخه با دستورهای گیت در ترمینال."
+    },
+    {
+      "t": 48.813,
+      "label": "key ctrl+`"
+    },
+    {
+      "t": 51.769,
+      "label": "focus terminal",
+      "x": 1075,
+      "y": 881
+    },
+    {
+      "t": 55.374,
+      "label": "typeKeys \"git status --short\""
+    },
+    {
+      "t": 55.761,
+      "label": "key enter"
+    },
+    {
+      "t": 66.737,
+      "label": "typeKeys \"echo \\\"- جلسه ۴: پوش\\\" >> docs/notes.md &&\""
+    },
+    {
+      "t": 67.042,
+      "label": "key enter"
+    },
+    {
+      "t": 70.648,
+      "label": "caption: و در پایان push می‌کنیم."
+    },
+    {
+      "t": 72.624,
+      "label": "typeKeys \"git push origin main\""
+    },
+    {
+      "t": 72.979,
+      "label": "key enter"
+    },
+    {
+      "t": 79.187,
+      "label": "typeKeys \"git log --oneline -3\""
+    },
+    {
+      "t": 79.57,
+      "label": "key enter"
+    }
+  ]
+}

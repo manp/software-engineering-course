@@ -1,0 +1,130 @@
+{
+  "startedAt": "2026-11-08T00:07:10.921Z",
+  "duration": 30.572,
+  "events": [
+    {
+      "t": 0.001,
+      "label": "wait 1.2s"
+    },
+    {
+      "t": 1.209,
+      "label": "caption: این محیط VS Code است؛ پنج بخش اصلی دارد."
+    },
+    {
+      "t": 1.21,
+      "label": "wait 1s"
+    },
+    {
+      "t": 3.404,
+      "label": "sidebar: explorer icon",
+      "x": 25,
+      "y": 481
+    },
+    {
+      "t": 4.695,
+      "label": "zoom 1.45x @169,216"
+    },
+    {
+      "t": 5.123,
+      "label": "caption: اکسپلورر: ساختار پوشه‌های پروژه"
+    },
+    {
+      "t": 6.07,
+      "label": "hover explorer root"
+    },
+    {
+      "t": 7.028,
+      "label": "zoom reset"
+    },
+    {
+      "t": 7.178,
+      "label": "caption: ادیتور: جایی که فایل را می‌خوانیم و ویرایش می‌کنیم."
+    },
+    {
+      "t": 7.324,
+      "label": "key ctrl+p"
+    },
+    {
+      "t": 8.814,
+      "label": "type \"README\""
+    },
+    {
+      "t": 9.435,
+      "label": "key enter"
+    },
+    {
+      "t": 12.368,
+      "label": "zoom 1.3x @688,296"
+    },
+    {
+      "t": 12.91,
+      "label": "zoom reset"
+    },
+    {
+      "t": 13.048,
+      "label": "caption: پنل ترمینال: دستورهای گیت و پروژه اینجا اجرا می‌شوند."
+    },
+    {
+      "t": 13.192,
+      "label": "key ctrl+`"
+    },
+    {
+      "t": 16.9,
+      "label": "terminal panel",
+      "x": 0,
+      "y": 0
+    },
+    {
+      "t": 17.826,
+      "label": "caption: نوار وضعیت: شاخهٔ گیت، خطاها و هشدارها."
+    },
+    {
+      "t": 17.888,
+      "label": "key ctrl+`"
+    },
+    {
+      "t": 19.982,
+      "label": "zoom 1.7x @960,1066"
+    },
+    {
+      "t": 21.46,
+      "label": "hover status bar"
+    },
+    {
+      "t": 22.387,
+      "label": "zoom reset"
+    },
+    {
+      "t": 22.52,
+      "label": "caption: پالت فرمان: همهٔ دستورها با Ctrl+Shift+P."
+    },
+    {
+      "t": 22.913,
+      "label": "key ctrl+shift+p"
+    },
+    {
+      "t": 25.432,
+      "label": "zoom 1.35x @961,36"
+    },
+    {
+      "t": 26.258,
+      "label": "type \">\""
+    },
+    {
+      "t": 27.796,
+      "label": "type \"theme\""
+    },
+    {
+      "t": 28.738,
+      "label": "zoom reset"
+    },
+    {
+      "t": 29.145,
+      "label": "key escape"
+    },
+    {
+      "t": 29.967,
+      "label": "wait 0.6s"
+    }
+  ]
+}

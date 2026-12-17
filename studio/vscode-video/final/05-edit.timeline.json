@@ -1,0 +1,107 @@
+{
+  "startedAt": "2026-11-08T09:09:33.341Z",
+  "duration": 32.807,
+  "events": [
+    {
+      "t": 0.001,
+      "label": "wait 1s"
+    },
+    {
+      "t": 1.017,
+      "label": "caption: سند نیازمندی‌ها را باز می‌کنیم."
+    },
+    {
+      "t": 1.248,
+      "label": "key ctrl+p"
+    },
+    {
+      "t": 3.617,
+      "label": "type \"00-overview.md\""
+    },
+    {
+      "t": 4.968,
+      "label": "key enter"
+    },
+    {
+      "t": 7.882,
+      "label": "caption: با نوع‌کردن، یک بخش تازه به سند اضافه می‌کنیم."
+    },
+    {
+      "t": 10.221,
+      "label": "focus editor",
+      "x": 1056,
+      "y": 336
+    },
+    {
+      "t": 10.817,
+      "label": "key ctrl+end"
+    },
+    {
+      "t": 11.759,
+      "label": "key enter"
+    },
+    {
+      "t": 12.361,
+      "label": "key enter"
+    },
+    {
+      "t": 13.688,
+      "label": "type \"## نقش‌ها\""
+    },
+    {
+      "t": 13.884,
+      "label": "key enter"
+    },
+    {
+      "t": 14.084,
+      "label": "key enter"
+    },
+    {
+      "t": 15.897,
+      "label": "type \"- دانشجو: ثبت درخواست\""
+    },
+    {
+      "t": 16.08,
+      "label": "key enter"
+    },
+    {
+      "t": 18.131,
+      "label": "type \"- استاد: بررسی و تأیید\""
+    },
+    {
+      "t": 18.874,
+      "label": "caption: با Ctrl+S ذخیره می‌کنیم. خطوط تازه با رنگ مشخص می‌شوند."
+    },
+    {
+      "t": 18.982,
+      "label": "key ctrl+s"
+    },
+    {
+      "t": 21.595,
+      "label": "key ctrl+shift+g"
+    },
+    {
+      "t": 24.213,
+      "label": "caption: تب Source Control تغییر یافته‌ها را نشان می‌دهد."
+    },
+    {
+      "t": 26.525,
+      "label": "open changed file diff",
+      "x": 120,
+      "y": 0
+    },
+    {
+      "t": 30.242,
+      "label": "caption: این نمای diff است: افزوده‌ها سبز، حذف‌شده‌ها قرمز."
+    },
+    {
+      "t": 30.925,
+      "label": "zoom 1.45x @1134,356"
+    },
+    {
+      "t": 32.666,
+      "label": "zoom reset"
+    }
+  ],
+  "videoDuration": 38.234
+}

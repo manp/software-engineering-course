@@ -1,0 +1,90 @@
+{
+  "startedAt": "2026-11-08T01:13:29.411Z",
+  "duration": 56.62,
+  "events": [
+    {
+      "t": 0.001,
+      "label": "wait 1s"
+    },
+    {
+      "t": 1.024,
+      "label": "caption: راه اول: از پالت فرمان، دستور Git: Clone را اجرا می‌کنیم."
+    },
+    {
+      "t": 2.542,
+      "label": "key ctrl+shift+p"
+    },
+    {
+      "t": 7.885,
+      "label": "type \"git clone\""
+    },
+    {
+      "t": 9.945,
+      "label": "caption: دستور Git: Clone را انتخاب می‌کنیم."
+    },
+    {
+      "t": 11.713,
+      "label": "key enter"
+    },
+    {
+      "t": 15.339,
+      "label": "caption: آدرس مخزن را در کادر وارد می‌کنیم."
+    },
+    {
+      "t": 20.378,
+      "label": "type \"https://github.com/manp/vscode-git-demo.\""
+    },
+    {
+      "t": 22.609,
+      "label": "key enter"
+    },
+    {
+      "t": 27.119,
+      "label": "caption: پوشهٔ مقصد را تأیید می‌کنیم."
+    },
+    {
+      "t": 28.423,
+      "label": "key enter"
+    },
+    {
+      "t": 32.466,
+      "label": "no open-dialog; continuing"
+    },
+    {
+      "t": 32.484,
+      "label": "caption: راه دوم: همان کار با دستور git در ترمینال."
+    },
+    {
+      "t": 33.839,
+      "label": "key ctrl+`"
+    },
+    {
+      "t": 36.347,
+      "label": "caption: دستور clone را در ترمینال می‌نویسیم."
+    },
+    {
+      "t": 37.412,
+      "label": "type \"cd ~ && ls\""
+    },
+    {
+      "t": 37.768,
+      "label": "key enter"
+    },
+    {
+      "t": 45.423,
+      "label": "type \"git clone https://github.com/manp/vscode\""
+    },
+    {
+      "t": 45.742,
+      "label": "key enter"
+    },
+    {
+      "t": 53.092,
+      "label": "type \"cd demo-terminal && git log --oneline\""
+    },
+    {
+      "t": 53.413,
+      "label": "key enter"
+    }
+  ]
+}

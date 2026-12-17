@@ -1,0 +1,120 @@
+{
+  "startedAt": "2026-11-08T01:17:33.460Z",
+  "duration": 40.523,
+  "events": [
+    {
+      "t": 0.001,
+      "label": "wait 1s"
+    },
+    {
+      "t": 1.009,
+      "label": "caption: در اکسپلورر، پوشهٔ specification را باز می‌کنیم."
+    },
+    {
+      "t": 3.392,
+      "label": "select specification folder",
+      "x": 112,
+      "y": 151
+    },
+    {
+      "t": 4.617,
+      "label": "caption: با پالت فرمان یک فایل تازه می‌سازیم."
+    },
+    {
+      "t": 6.043,
+      "label": "key ctrl+shift+p"
+    },
+    {
+      "t": 10.062,
+      "label": "type \"new file\""
+    },
+    {
+      "t": 11.686,
+      "label": "key enter"
+    },
+    {
+      "t": 14.405,
+      "label": "caption: نام کامل با مسیر را وارد می‌کنیم."
+    },
+    {
+      "t": 17.508,
+      "label": "type \"specification/01-client-request.md\""
+    },
+    {
+      "t": 19.061,
+      "label": "key enter"
+    },
+    {
+      "t": 22.488,
+      "label": "caption: محتوای سند درخواست مشتری را می‌نویسیم."
+    },
+    {
+      "t": 24.657,
+      "label": "type \"# درخواست مشتری\""
+    },
+    {
+      "t": 24.854,
+      "label": "key enter"
+    },
+    {
+      "t": 25.03,
+      "label": "key enter"
+    },
+    {
+      "t": 25.499,
+      "label": "type \"## شرح\""
+    },
+    {
+      "t": 25.716,
+      "label": "key enter"
+    },
+    {
+      "t": 28.959,
+      "label": "type \"مشتری می‌خواهد وضعیت درخواستش را پیگیری \""
+    },
+    {
+      "t": 29.169,
+      "label": "key enter"
+    },
+    {
+      "t": 29.384,
+      "label": "key enter"
+    },
+    {
+      "t": 30.596,
+      "label": "type \"## معیار پذیرش\""
+    },
+    {
+      "t": 30.832,
+      "label": "key enter"
+    },
+    {
+      "t": 32.669,
+      "label": "type \"- شمارهٔ پیگیری یکتا باشد\""
+    },
+    {
+      "t": 32.886,
+      "label": "key enter"
+    },
+    {
+      "t": 35.512,
+      "label": "type \"- وضعیت در چهار مرحله نمایش داده شود\""
+    },
+    {
+      "t": 36.165,
+      "label": "caption: با Ctrl+S ذخیره می‌کنیم."
+    },
+    {
+      "t": 36.278,
+      "label": "key ctrl+s"
+    },
+    {
+      "t": 38.894,
+      "label": "file visible in tree: false"
+    },
+    {
+      "t": 38.914,
+      "label": "caption: فایل تازه در پوشهٔ specification دیده می‌شود."
+    }
+  ]
+}

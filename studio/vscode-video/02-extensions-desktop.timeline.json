@@ -1,0 +1,98 @@
+{
+  "startedAt": "2026-11-08T01:11:36.317Z",
+  "duration": 37.232,
+  "events": [
+    {
+      "t": 0,
+      "label": "wait 1s"
+    },
+    {
+      "t": 1.029,
+      "label": "caption: نمای Extensions: افزونه‌های نصب‌شده اینجا هستند."
+    },
+    {
+      "t": 1.454,
+      "label": "key ctrl+shift+x"
+    },
+    {
+      "t": 5.464,
+      "label": "zoom 1.4x @198,238"
+    },
+    {
+      "t": 7.099,
+      "label": "installed list has markdown+gitlens: true"
+    },
+    {
+      "t": 7.956,
+      "label": "hover installed extension"
+    },
+    {
+      "t": 8.866,
+      "label": "zoom reset"
+    },
+    {
+      "t": 9.646,
+      "label": "caption: در جست‌وجو، یک افزونهٔ دیگر را پیدا می‌کنیم."
+    },
+    {
+      "t": 11.771,
+      "label": "focus extension search",
+      "x": 199,
+      "y": 86
+    },
+    {
+      "t": 12.367,
+      "label": "key ctrl+a"
+    },
+    {
+      "t": 13.383,
+      "label": "type \"python\""
+    },
+    {
+      "t": 17.345,
+      "label": "caption: نتایج جست‌وجو با نام ناشر و تعداد نصب."
+    },
+    {
+      "t": 17.924,
+      "label": "zoom 1.45x @196,168"
+    },
+    {
+      "t": 19.256,
+      "label": "zoom reset"
+    },
+    {
+      "t": 19.794,
+      "label": "caption: روی نتیجه کلیک می‌کنیم تا صفحهٔ جزئیات باز شود."
+    },
+    {
+      "t": 21.432,
+      "label": "open extension details",
+      "x": 196,
+      "y": 138
+    },
+    {
+      "t": 25.009,
+      "label": "caption: دکمهٔ Install نصب را شروع می‌کند."
+    },
+    {
+      "t": 26.536,
+      "label": "click install",
+      "x": 310,
+      "y": 165
+    },
+    {
+      "t": 32.071,
+      "label": "install button state: [\"migrate\",\"update\",\"install\",\"installing\",\"set display language\",\"clear display language\",\"install\",\"install\"]"
+    },
+    {
+      "t": 32.093,
+      "label": "caption: برمی‌گردیم به فهرست افزونه‌های نصب‌شده."
+    },
+    {
+      "t": 34.393,
+      "label": "back to installed",
+      "x": 305,
+      "y": 85
+    }
+  ]
+}

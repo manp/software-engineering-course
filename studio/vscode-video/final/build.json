@@ -1,0 +1,132 @@
+[
+  {
+    "clip": "01-interface",
+    "crop_w": 1590,
+    "crop_h": 894,
+    "x": 328,
+    "y": 8,
+    "eff_zoom": 1.208,
+    "ink_x": [
+      367,
+      1890
+    ],
+    "captions": 9
+  },
+  {
+    "clip": "02-extensions",
+    "crop_w": 1590,
+    "crop_h": 894,
+    "x": 328,
+    "y": 0,
+    "eff_zoom": 1.208,
+    "ink_x": [
+      367,
+      1890
+    ],
+    "captions": 8
+  },
+  {
+    "clip": "03-clone",
+    "crop_w": 1590,
+    "crop_h": 894,
+    "x": 328,
+    "y": 8,
+    "eff_zoom": 1.208,
+    "ink_x": [
+      367,
+      1890
+    ],
+    "captions": 9
+  },
+  {
+    "clip": "04-markdown",
+    "crop_w": 1552,
+    "crop_h": 872,
+    "x": 366,
+    "y": 8,
+    "eff_zoom": 1.237,
+    "ink_x": [
+      406,
+      1890
+    ],
+    "captions": 6
+  },
+  {
+    "clip": "05-edit",
+    "crop_w": 1590,
+    "crop_h": 894,
+    "x": 328,
+    "y": 0,
+    "eff_zoom": 1.208,
+    "ink_x": [
+      367,
+      1890
+    ],
+    "captions": 5
+  },
+  {
+    "clip": "06-newfile",
+    "crop_w": 1590,
+    "crop_h": 894,
+    "x": 328,
+    "y": 8,
+    "eff_zoom": 1.208,
+    "ink_x": [
+      367,
+      1890
+    ],
+    "captions": 8
+  },
+  {
+    "clip": "07-commit",
+    "crop_w": 1590,
+    "crop_h": 894,
+    "x": 328,
+    "y": 8,
+    "eff_zoom": 1.208,
+    "ink_x": [
+      367,
+      1890
+    ],
+    "captions": 8
+  },
+  {
+    "clip": "08-mobile",
+    "crop_w": 1590,
+    "crop_h": 894,
+    "x": 328,
+    "y": 18,
+    "eff_zoom": 1.208,
+    "ink_x": [
+      367,
+      1890
+    ],
+    "captions": 7
+  },
+  {
+    "clip": "09-mobile-terminal",
+    "crop_w": 1590,
+    "crop_h": 894,
+    "x": 328,
+    "y": 18,
+    "eff_zoom": 1.208,
+    "ink_x": [
+      367,
+      1890
+    ],
+    "captions": 5
+  },
+  {
+    "clip": "10-planning-chain",
+    "crop_w": 1588,
+    "crop_h": 892,
+    "x": 328,
+    "y": 0,
+    "eff_zoom": 1.208,
+    "ink_x": [
+      367,
+      1888
+    ],
+    "captions": 37
+  }
+]

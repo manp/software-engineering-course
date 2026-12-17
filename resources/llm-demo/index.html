@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>اتصال ساده به LLM — دموی کلاس</title>
+<style>
+  body{font-family:system-ui,sans-serif;max-width:760px;margin:2rem auto;padding:0 1rem;line-height:1.8}
+  h1{font-size:1.4rem}
+  .note{background:#fff8e1;border-right:4px solid #f9a825;padding:.8rem 1rem;border-radius:6px;margin:1rem 0;font-size:.92rem}
+  #log{border:1px solid #ddd;border-radius:8px;padding:1rem;height:340px;overflow-y:auto;margin-bottom:.75rem;background:#fafafa}
+  .msg{margin:.5rem 0;padding:.55rem .8rem;border-radius:8px;white-space:pre-wrap}
+  .user{background:#e3f2fd}
+  .bot{background:#fff;border:1px solid #eee}
+  .err{background:#ffebee;color:#b71c1c}
+  .info{background:#e8f5e9;font-size:.85rem;color:#1b5e20}
+  #row{display:flex;gap:.5rem}
+  #inp{flex:1;padding:.65rem;font-size:1rem;border:1px solid #ccc;border-radius:6px}
+  button{padding:.65rem 1.2rem;font-size:1rem;cursor:pointer;border:0;border-radius:6px;background:#1976d2;color:#fff}
+  button:disabled{background:#90a4ae;cursor:not-allowed}
+  select,label{font-size:.9rem}
+</style>
+</head>
+<body>
+<h1>اتصال ساده به یک LLM</h1>
+
+<div class="note">
+  <b>این دمو کلید API لازم ندارد.</b> مدل در خود مرورگر دانلود و اجرا می‌شود.
+  اولین بار چند دقیقه طول می‌کشد؛ بارهای بعد سریع است.
+</div>
+
+<div id="log"></div>
+<div id="row">
+  <input id="inp" placeholder="سؤالت را بنویس... (مثلاً: سلام، خودت را معرفی کن)">
+  <button id="send" disabled>صبر کن...</button>
+</div>
+
+<script type="module">
+const log  = document.getElementById('log');
+const inp  = document.getElementById('inp');
+const send = document.getElementById('send');
+
+const MODEL = 'Llama-3.2-1B-Instruct-q4f16_1-MLC';
+
+let engine = null;
+let busy = false;
+
+const history = [
+  { role:'system', content:'تو یک دستیار فارسی‌زبان مختصر هستی. جواب‌ها را کوتاه و روشن بده.' }
+];
+
+function add(text, cls){
+  const d = document.createElement('div');
+  d.className = 'msg ' + cls;
+  d.textContent = text;
+  log.appendChild(d);
+  log.scrollTop = log.scrollHeight;
+  return d;
+}
+
+async function boot(){
+  const box = add('📥 در حال بارگذاری کتابخانه و مدل...', 'info');
+  try {
+    const webllm = await import('https://esm.run/@mlc-ai/web-llm');
+    engine = await webllm.CreateMLCEngine(MODEL, {
+      initProgressCallback: p => { box.textContent = '📥 ' + p.text; }
+    });
+    box.textContent = '✅ مدل آماده است. حالا می‌توانی بپرسی.';
+    box.className = 'msg info';
+    send.disabled = false;
+    send.textContent = 'بفرست';
+    inp.focus();
+  } catch(e){
+    box.textContent = '❌ بارگذاری نشد: ' + e.message +
+      '\n\nاگر WebGPU نداری، از مسیر ابری استفاده کن (بخش ۵ جلسه).';
+    box.className = 'msg err';
+  }
+}
+
+async function ask(text){
+  text = text.trim();
+  if(!text || busy || !engine) return;
+  busy = true; send.disabled = true; send.textContent = 'فکر می‌کند...';
+
+  add(text, 'user');
+  history.push({ role:'user', content:text });
+  inp.value = '';
+
+  try{
+    const reply = await engine.chat.completions.create({ messages: history });
+    const answer = reply.choices[0].message.content || '(پاسخ خالی)';
+    add(answer, 'bot');
+    history.push({ role:'assistant', content:answer });
+
+    // مدیریت طول گفتگو — بدون این خط، بعد از چند پیام کند می‌شود
+    if(history.length > 21) history.splice(1, 2);
+
+    add('— حافظه: ' + history.length + ' پیام —', 'info');
+  }catch(e){
+    add('خطا: ' + e.message, 'err');
+    history.pop();
+  }finally{
+    busy = false; send.disabled = false; send.textContent = 'بفرست';
+  }
+}
+
+send.onclick = () => ask(inp.value);
+inp.onkeydown = e => { if(e.key === 'Enter') ask(inp.value); };
+
+boot();
+</script>
+</body>
+</html>

@@ -1,0 +1,13 @@
+{
+  "_note": "Measured: first burned caption appearance in video minus its timeline t. Derived from pixels, not estimated.",
+  "01-interface": 4.77,
+  "02-extensions": 5.39,
+  "03-clone": 4.72,
+  "04-markdown": 4.74,
+  "05-edit": 4.73,
+  "06-newfile": 4.73,
+  "07-commit": 4.72,
+  "08-mobile": 4.92,
+  "09-mobile-terminal": 5.49,
+  "10-planning-chain": 4.78
+}

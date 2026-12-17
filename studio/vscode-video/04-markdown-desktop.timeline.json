@@ -1,0 +1,54 @@
+{
+  "startedAt": "2026-11-08T00:12:48.468Z",
+  "duration": 20.204,
+  "events": [
+    {
+      "t": 0.005,
+      "label": "wait 1s"
+    },
+    {
+      "t": 1.018,
+      "label": "caption: فایل README را با Ctrl+P باز می‌کنیم."
+    },
+    {
+      "t": 2.386,
+      "label": "key ctrl+p"
+    },
+    {
+      "t": 4.704,
+      "label": "type \"README.md\""
+    },
+    {
+      "t": 6.036,
+      "label": "key enter"
+    },
+    {
+      "t": 8.762,
+      "label": "caption: این متن Markdown خام است."
+    },
+    {
+      "t": 8.789,
+      "label": "caption: با Ctrl+Shift+V پیش‌نمایش را باز می‌کنیم."
+    },
+    {
+      "t": 9.986,
+      "label": "key ctrl+shift+v"
+    },
+    {
+      "t": 14.947,
+      "label": "caption: این نسخهٔ رندرشده است: عنوان، فهرست و بلوک کد."
+    },
+    {
+      "t": 16.932,
+      "label": "zoom 1.4x @1492,327"
+    },
+    {
+      "t": 19.238,
+      "label": "zoom reset"
+    },
+    {
+      "t": 19.401,
+      "label": "wait 0.8s"
+    }
+  ]
+}

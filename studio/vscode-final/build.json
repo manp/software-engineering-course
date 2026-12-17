@@ -1,0 +1,75 @@
+{
+ "voice": "fa-IR-FaridNeural",
+ "clips": [
+  {
+   "id": "01-interface",
+   "duration": 35.067,
+   "cues": 7,
+   "offset": 4.77,
+   "bytes": 1505794
+  },
+  {
+   "id": "02-extensions",
+   "duration": 32.767,
+   "cues": 6,
+   "offset": 5.39,
+   "bytes": 978861
+  },
+  {
+   "id": "03-clone",
+   "duration": 63.034,
+   "cues": 13,
+   "offset": 4.72,
+   "bytes": 2161937
+  },
+  {
+   "id": "04-markdown",
+   "duration": 26.034,
+   "cues": 5,
+   "offset": 4.74,
+   "bytes": 772566
+  },
+  {
+   "id": "05-edit",
+   "duration": 38.234,
+   "cues": 6,
+   "offset": 4.73,
+   "bytes": 1307905
+  },
+  {
+   "id": "06-newfile",
+   "duration": 45.567,
+   "cues": 10,
+   "offset": 4.73,
+   "bytes": 1395651
+  },
+  {
+   "id": "07-commit",
+   "duration": 80.3,
+   "cues": 14,
+   "offset": 4.72,
+   "bytes": 1857799
+  },
+  {
+   "id": "08-mobile",
+   "duration": 30.867,
+   "cues": 7,
+   "offset": 4.92,
+   "bytes": 819341
+  },
+  {
+   "id": "09-mobile-terminal",
+   "duration": 28.134,
+   "cues": 6,
+   "offset": 5.49,
+   "bytes": 795486
+  },
+  {
+   "id": "10-planning-chain",
+   "duration": 289.167,
+   "cues": 67,
+   "offset": 4.78,
+   "bytes": 22555528
+  }
+ ]
+}

@@ -1,0 +1,95 @@
+{
+  "startedAt": "2026-11-08T10:44:24.044Z",
+  "duration": 26.428,
+  "events": [
+    {
+      "t": 0.001,
+      "label": "wait 1s"
+    },
+    {
+      "t": 1.105,
+      "label": "caption: نمای Extensions: افزونه‌های نصب‌شده اینجا هستند."
+    },
+    {
+      "t": 1.122,
+      "label": "caption: نمای افزونه‌ها را باز می‌کنیم."
+    },
+    {
+      "t": 1.788,
+      "label": "key ctrl+shift+x"
+    },
+    {
+      "t": 5.747,
+      "label": "zoom 1.4x @0,170"
+    },
+    {
+      "t": 7.403,
+      "label": "installed list has markdown+gitlens: false"
+    },
+    {
+      "t": 8.198,
+      "label": "hover installed extension"
+    },
+    {
+      "t": 9.116,
+      "label": "zoom reset"
+    },
+    {
+      "t": 9.857,
+      "label": "caption: در جست‌وجو، یک افزونهٔ دیگر را پیدا می‌کنیم."
+    },
+    {
+      "t": 9.864,
+      "label": "caption: کادر جست‌وجوی marketplace را می‌زنیم."
+    },
+    {
+      "t": 11.814,
+      "label": "focus extension search",
+      "x": 0,
+      "y": 0
+    },
+    {
+      "t": 12.381,
+      "label": "key ctrl+a"
+    },
+    {
+      "t": 13.204,
+      "label": "type \"python\""
+    },
+    {
+      "t": 17.176,
+      "label": "caption: نتایج جست‌وجو با نام ناشر و تعداد نصب."
+    },
+    {
+      "t": 17.725,
+      "label": "zoom 1.45x @0,60"
+    },
+    {
+      "t": 19.055,
+      "label": "zoom reset"
+    },
+    {
+      "t": 19.631,
+      "label": "caption: روی نتیجه کلیک می‌کنیم تا صفحهٔ جزئیات باز شود."
+    },
+    {
+      "t": 20.641,
+      "label": "open extension details",
+      "x": 0,
+      "y": 30
+    },
+    {
+      "t": 24.054,
+      "label": "caption: صفحهٔ جزئیات و دکمهٔ Install."
+    },
+    {
+      "t": 24.078,
+      "label": "no Install button on the details page"
+    },
+    {
+      "t": 24.089,
+      "label": "caption: برمی‌گردیم به فهرست افزونه‌های نصب‌شده."
+    }
+  ],
+  "videoDuration": 32.767
+}
